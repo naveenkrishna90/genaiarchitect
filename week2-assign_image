@@ -1,0 +1,45 @@
+image json
+
+Normal template reverse engineered from the prompt
+{
+  "prompt": "Create a high-quality travel poster collage titled 'Dubai in December – Top Places to Visit'. The collage should feature iconic Dubai attractions in winter season. Include: Burj Khalifa with Dubai Fountain at night, Burj Al Arab at sunset by the sea, Dubai Miracle Garden with colorful heart-shaped floral arches, Dubai Marina skyline with yachts at night, a Desert Safari scene with camels and 4x4 vehicles at golden sunset, and Ski Dubai indoor snow park with people enjoying snow. Use vibrant colors, cinematic lighting, festive December vacation mood, clear readable labels for each place, modern travel poster typography, ultra-realistic photography style, 4K resolution.",
+  "style": "photorealistic, travel poster, cinematic lighting",
+  "aspect_ratio": "1:1",
+  "quality": "high",
+  "color_palette": "vibrant, warm city lights, cool winter blues",
+  "text_overlay": {
+    "title": "Dubai in December",
+    "subtitle": "Top Places to Visit",
+    "labels": [
+      "Burj Khalifa",
+      "Burj Al Arab",
+      "Miracle Garden",
+      "Dubai Marina",
+      "Desert Safari",
+      "Ski Dubai"
+    ]
+  }
+}
+
+
+Correct Json template
+{
+  "prompt": "Create a high-quality travel poster collage titled 'Dubai in December – Top Places to Visit'. The collage should feature iconic Dubai attractions during the winter season. Include: Burj Khalifa with Dubai Fountain illuminated at night, Burj Al Arab at sunset by the sea, Dubai Miracle Garden with colorful heart-shaped floral arches, Dubai Marina skyline with yachts and city lights at night, a Desert Safari scene with camels and 4x4 vehicles during a golden sunset, Ski Dubai indoor snow park with people enjoying snow activities, and skydiving over Palm Jumeirah with the Palm-shaped island clearly visible below. Use vibrant colors, cinematic yet natural lighting, a festive December vacation mood, modern travel poster typography, ultra-realistic photography style, and 4K resolution. Ensure each location has distinct natural color tones and clear readable labels.",
+  "style": "photorealistic, travel poster, cinematic and natural lighting",
+  "aspect_ratio": "1:1",
+  "quality": "high",
+  "color_palette": "vibrant, warm city lights, cool winter blues, distinct natural colors for each location",
+  "text_overlay": {
+    "title": "Dubai in December",
+    "subtitle": "Top Places to Visit",
+    "labels": [
+      "Burj Khalifa",
+      "Burj Al Arab",
+      "Miracle Garden",
+      "Dubai Marina",
+      "Desert Safari",
+      "Ski Dubai",
+      "Skydiving at Palm Jumeirah"
+    ]
+  }
+}
